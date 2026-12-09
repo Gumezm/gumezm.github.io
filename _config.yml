@@ -29,8 +29,10 @@ url: "https://www.seija.org"
 github:
   username: Gumezm # change to your GitHub username
 
-twitter:
-  username: # change to your Twitter username
+# 未使用 Twitter：整块注释掉。jekyll-seo-tag 只要 `site.twitter` 键存在就输出
+# twitter:site，username 留空会得到 content="@" 的无效 meta。
+# twitter:
+#   username: # change to your Twitter username
 
 social:
   # Change to your full name.
